@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 900" width="1280" height="900" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title">
+<title id="title">DIU campus network - logical topology</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30.0" y="40.0" font-size="22" font-weight="700" fill="#212529" text-anchor="start">DIU Campus Network — Logical Topology</text>
+<text x="30.0" y="62.0" font-size="12.5" font-weight="normal" fill="#495057" text-anchor="start">Academic prototype · hierarchical core / distribution / access · OSPF area 0 · HSRP · LACP · 802.1Q · NAT/PAT · dual ISP</text>
+<ellipse cx="588" cy="118" rx="52" ry="26" fill="#f1f3f5"/>
+<ellipse cx="640" cy="104" rx="62" ry="32" fill="#f1f3f5"/>
+<ellipse cx="692" cy="118" rx="52" ry="26" fill="#f1f3f5"/>
+<ellipse cx="640" cy="126" rx="80" ry="22" fill="#f1f3f5"/>
+<text x="640.0" y="118.0" font-size="15" font-weight="700" fill="#495057" text-anchor="middle">Internet</text>
+<line x1="480.0" y1="118.0" x2="530.0" y2="116.0" stroke="#e8590c" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="360.0" y="101.0" width="120.0" height="34.0" rx="7" fill="#fff4e6" stroke="#e8590c" stroke-width="1.8"/>
+<text x="420.0" y="116.0" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">ISP-A</text>
+<text x="420.0" y="130.0" font-size="9.5" font-weight="normal" fill="#495057" text-anchor="middle">lab: simulated ISP</text>
+<line x1="420.0" y1="135.0" x2="420.0" y2="196.0" stroke="#e8590c" stroke-width="2.2"/>
+<text x="428.0" y="170.0" font-size="10.5" font-weight="normal" fill="#e8590c" text-anchor="start">203.0.113.0/30</text>
+<rect x="350.0" y="197.0" width="140.0" height="42.0" rx="7" fill="#fff4e6" stroke="#e8590c" stroke-width="1.8"/>
+<text x="420.0" y="216.0" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">EDGE-R1</text>
+<text x="420.0" y="230.0" font-size="9.5" font-weight="normal" fill="#495057" text-anchor="middle">NAT/PAT · primary</text>
+<text x="336.0" y="214.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">OSPF default route, metric 10</text>
+<text x="336.0" y="228.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">website: static NAT → 203.0.113.70</text>
+<line x1="800.0" y1="118.0" x2="750.0" y2="116.0" stroke="#e8590c" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="800.0" y="101.0" width="120.0" height="34.0" rx="7" fill="#fff4e6" stroke="#e8590c" stroke-width="1.8"/>
+<text x="860.0" y="116.0" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">ISP-B</text>
+<text x="860.0" y="130.0" font-size="9.5" font-weight="normal" fill="#495057" text-anchor="middle">lab: simulated ISP</text>
+<line x1="860.0" y1="135.0" x2="860.0" y2="196.0" stroke="#e8590c" stroke-width="2.2"/>
+<text x="868.0" y="170.0" font-size="10.5" font-weight="normal" fill="#e8590c" text-anchor="start">198.51.100.0/30</text>
+<rect x="790.0" y="197.0" width="140.0" height="42.0" rx="7" fill="#fff4e6" stroke="#e8590c" stroke-width="1.8"/>
+<text x="860.0" y="216.0" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">EDGE-R2</text>
+<text x="860.0" y="230.0" font-size="9.5" font-weight="normal" fill="#495057" text-anchor="middle">NAT/PAT · backup</text>
+<text x="944.0" y="214.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="start">OSPF default route, metric 100</text>
+<text x="944.0" y="228.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="start">website: static NAT → 198.51.100.70</text>
+<rect x="440.0" y="290.0" width="400.0" height="112.0" rx="12" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="452.0" y="308.0" font-size="11" font-weight="700" fill="#495057" text-anchor="start">CORE · data-centre gateways</text>
+<line x1="420.0" y1="239.0" x2="530.0" y2="290.0" stroke="#1971c2" stroke-width="2.2"/>
+<line x1="860.0" y1="239.0" x2="750.0" y2="290.0" stroke="#1971c2" stroke-width="2.2"/>
+<text x="400.0" y="266.0" font-size="10.5" font-weight="normal" fill="#1971c2" text-anchor="end">2 × routed /30</text>
+<text x="880.0" y="266.0" font-size="10.5" font-weight="normal" fill="#1971c2" text-anchor="start">2 × routed /30</text>
+<line x1="610.0" y1="345.0" x2="670.0" y2="345.0" stroke="#1971c2" stroke-width="3"/>
+<text x="640.0" y="338.0" font-size="10" font-weight="normal" fill="#1971c2" text-anchor="middle">L3 peer</text>
+<rect x="480.0" y="325.0" width="130.0" height="40.0" rx="7" fill="#e7f5ff" stroke="#1971c2" stroke-width="1.8"/>
+<text x="545.0" y="343.0" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">CORE-SW1</text>
+<text x="545.0" y="357.0" font-size="9.5" font-weight="normal" fill="#495057" text-anchor="middle">HSRP active · STP root</text>
+<rect x="670.0" y="325.0" width="130.0" height="40.0" rx="7" fill="#e7f5ff" stroke="#1971c2" stroke-width="1.8"/>
+<text x="735.0" y="343.0" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">CORE-SW2</text>
+<text x="735.0" y="357.0" font-size="9.5" font-weight="normal" fill="#495057" text-anchor="middle">HSRP standby</text>
+<text x="640.0" y="392.0" font-size="10" font-weight="normal" fill="#868e96" text-anchor="middle" font-style="italic">Every line into this box = one link to each core switch</text>
+<rect x="990.0" y="262.0" width="260.0" height="208.0" rx="12" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="1002.0" y="280.0" font-size="11" font-weight="700" fill="#495057" text-anchor="start">DATA CENTRE · 10.1.0.0/16</text>
+<rect x="1055.0" y="291.0" width="130.0" height="34.0" rx="7" fill="#e6fcf5" stroke="#099268" stroke-width="1.8"/>
+<text x="1120.0" y="306.0" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">DC-SW1</text>
+<text x="1120.0" y="320.0" font-size="9.5" font-weight="normal" fill="#495057" text-anchor="middle">servers · DMZ · WLC</text>
+<line x1="840.0" y1="345.0" x2="1055.0" y2="308.0" stroke="#099268" stroke-width="2.2"/>
+<text x="905.0" y="318.0" font-size="10.5" font-weight="normal" fill="#099268" text-anchor="middle">2 × 802.1Q trunk</text>
+<text x="1004.0" y="346.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">WLC-1</text>
+<text x="1236.0" y="346.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.1.10.20</text>
+<text x="1004.0" y="361.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">SRV-DHCP-DNS</text>
+<text x="1236.0" y="361.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.1.80.10</text>
+<text x="1004.0" y="376.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">SRV-DIRECTORY</text>
+<text x="1236.0" y="376.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.1.80.11</text>
+<text x="1004.0" y="391.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">SRV-ERP</text>
+<text x="1236.0" y="391.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.1.80.20</text>
+<text x="1004.0" y="406.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">SRV-LMS</text>
+<text x="1236.0" y="406.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.1.80.21</text>
+<text x="1004.0" y="421.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">SRV-NMS</text>
+<text x="1236.0" y="421.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.1.80.30</text>
+<text x="1004.0" y="436.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">SRV-NVR</text>
+<text x="1236.0" y="436.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.1.80.40</text>
+<text x="1004.0" y="451.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">DMZ-WEB</text>
+<text x="1236.0" y="451.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.1.90.10</text>
+<rect x="30.0" y="262.0" width="270.0" height="208.0" rx="12" fill="#ffffff" stroke="#dee2e6" stroke-width="1.2"/>
+<text x="44.0" y="284.0" font-size="12" font-weight="700" fill="#212529" text-anchor="start">Legend</text>
+<line x1="44.0" y1="304.0" x2="84.0" y2="304.0" stroke="#1971c2" stroke-width="2.4"/>
+<text x="94.0" y="308.0" font-size="11" font-weight="normal" fill="#212529" text-anchor="start">Routed link (/30, OSPF)</text>
+<line x1="44.0" y1="325.0" x2="84.0" y2="325.0" stroke="#099268" stroke-width="2.4"/>
+<text x="94.0" y="329.0" font-size="11" font-weight="normal" fill="#212529" text-anchor="start">802.1Q trunk</text>
+<line x1="44.0" y1="346.0" x2="84.0" y2="346.0" stroke="#099268" stroke-width="2.4" stroke-dasharray="6 4"/>
+<text x="94.0" y="350.0" font-size="11" font-weight="normal" fill="#212529" text-anchor="start">LACP EtherChannel trunk (2 links)</text>
+<line x1="44.0" y1="367.0" x2="84.0" y2="367.0" stroke="#e8590c" stroke-width="2.4"/>
+<text x="94.0" y="371.0" font-size="11" font-weight="normal" fill="#212529" text-anchor="start">Internet / WAN link</text>
+<rect x="48.0" y="380.0" width="32.0" height="16.0" rx="4" fill="#fff4e6" stroke="#e8590c" stroke-width="1.6"/>
+<text x="94.0" y="392.0" font-size="11" font-weight="normal" fill="#212529" text-anchor="start">Router</text>
+<rect x="48.0" y="401.0" width="32.0" height="16.0" rx="4" fill="#e7f5ff" stroke="#1971c2" stroke-width="1.6"/>
+<text x="94.0" y="413.0" font-size="11" font-weight="normal" fill="#212529" text-anchor="start">Multilayer switch (L3)</text>
+<rect x="48.0" y="422.0" width="32.0" height="16.0" rx="4" fill="#e6fcf5" stroke="#099268" stroke-width="1.6"/>
+<text x="94.0" y="434.0" font-size="11" font-weight="normal" fill="#212529" text-anchor="start">Access switch (L2)</text>
+<text x="44.0" y="459.0" font-size="11" font-weight="600" fill="#1971c2" text-anchor="start">Addressing: 10.&lt;block&gt;.&lt;VLAN&gt;.0</text>
+<line x1="480.0" y1="402.0" x2="145.6" y2="560.0" stroke="#1971c2" stroke-width="2.2"/>
+<rect x="30.0" y="560.0" width="231.2" height="300.0" rx="12" fill="#ffffff" stroke="#ced4da" stroke-width="1.4"/>
+<text x="42.0" y="582.0" font-size="12.5" font-weight="700" fill="#212529" text-anchor="start">ADMIN · Administrative Building</text>
+<text x="42.0" y="599.0" font-size="11" font-weight="normal" fill="#495057" text-anchor="start">10.11.0.0/16</text>
+<rect x="70.6" y="614.0" width="150.0" height="36.0" rx="7" fill="#e7f5ff" stroke="#1971c2" stroke-width="1.8"/>
+<text x="145.6" y="630.0" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">DIST-ADMIN</text>
+<text x="145.6" y="644.0" font-size="9.5" font-weight="normal" fill="#495057" text-anchor="middle">L3 gateways · OSPF</text>
+<line x1="145.6" y1="650.0" x2="87.8" y2="688.0" stroke="#099268" stroke-width="2.2" stroke-dasharray="6 4"/>
+<rect x="34.0" y="689.0" width="107.6" height="30.0" rx="7" fill="#e6fcf5" stroke="#099268" stroke-width="1.8"/>
+<text x="87.8" y="708.5" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">ACC-ADMIN-1</text>
+<line x1="145.6" y1="650.0" x2="203.4" y2="688.0" stroke="#099268" stroke-width="2.2" stroke-dasharray="6 4"/>
+<rect x="149.6" y="689.0" width="107.6" height="30.0" rx="7" fill="#e6fcf5" stroke="#099268" stroke-width="1.8"/>
+<text x="203.4" y="708.5" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">ACC-ADMIN-2</text>
+<text x="42.0" y="756.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">10  MGMT</text>
+<text x="249.2" y="756.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.11.10.0/24</text>
+<text x="42.0" y="771.5" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">15  AP-MGMT</text>
+<text x="249.2" y="771.5" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.11.15.0/24</text>
+<text x="42.0" y="787.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">20  ADMIN</text>
+<text x="249.2" y="787.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.11.20.0/24</text>
+<text x="42.0" y="802.5" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">30  FACULTY</text>
+<text x="249.2" y="802.5" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.11.30.0/24</text>
+<text x="42.0" y="818.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">60  VOICE</text>
+<text x="249.2" y="818.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.11.60.0/24</text>
+<text x="42.0" y="833.5" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">70  CCTV</text>
+<text x="249.2" y="833.5" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.11.70.0/24</text>
+<line x1="560.0" y1="402.0" x2="392.8" y2="560.0" stroke="#1971c2" stroke-width="2.2"/>
+<rect x="277.2" y="560.0" width="231.2" height="300.0" rx="12" fill="#ffffff" stroke="#ced4da" stroke-width="1.4"/>
+<text x="289.2" y="582.0" font-size="12.5" font-weight="700" fill="#212529" text-anchor="start">AB1 · Academic Building 1</text>
+<text x="289.2" y="599.0" font-size="11" font-weight="normal" fill="#495057" text-anchor="start">10.12.0.0/16</text>
+<rect x="317.8" y="614.0" width="150.0" height="36.0" rx="7" fill="#e7f5ff" stroke="#1971c2" stroke-width="1.8"/>
+<text x="392.8" y="630.0" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">DIST-AB1</text>
+<text x="392.8" y="644.0" font-size="9.5" font-weight="normal" fill="#495057" text-anchor="middle">L3 gateways · OSPF</text>
+<line x1="392.8" y1="650.0" x2="335.0" y2="688.0" stroke="#099268" stroke-width="2.2" stroke-dasharray="6 4"/>
+<rect x="281.2" y="689.0" width="107.6" height="30.0" rx="7" fill="#e6fcf5" stroke="#099268" stroke-width="1.8"/>
+<text x="335.0" y="708.5" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">ACC-AB1-1</text>
+<line x1="392.8" y1="650.0" x2="450.6" y2="688.0" stroke="#099268" stroke-width="2.2" stroke-dasharray="6 4"/>
+<rect x="396.8" y="689.0" width="107.6" height="30.0" rx="7" fill="#e6fcf5" stroke="#099268" stroke-width="1.8"/>
+<text x="450.6" y="708.5" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">ACC-AB1-2</text>
+<text x="289.2" y="756.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">10  MGMT</text>
+<text x="496.4" y="756.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.12.10.0/24</text>
+<text x="289.2" y="771.5" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">15  AP-MGMT</text>
+<text x="496.4" y="771.5" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.12.15.0/24</text>
+<text x="289.2" y="787.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">30  FACULTY</text>
+<text x="496.4" y="787.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.12.30.0/24</text>
+<text x="289.2" y="802.5" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">40  LAB</text>
+<text x="496.4" y="802.5" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.12.40.0/22</text>
+<text x="289.2" y="818.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">60  VOICE</text>
+<text x="496.4" y="818.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.12.60.0/24</text>
+<text x="289.2" y="833.5" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">70  CCTV</text>
+<text x="496.4" y="833.5" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.12.70.0/24</text>
+<line x1="640.0" y1="402.0" x2="640.0" y2="560.0" stroke="#1971c2" stroke-width="2.2"/>
+<rect x="524.4" y="560.0" width="231.2" height="300.0" rx="12" fill="#ffffff" stroke="#ced4da" stroke-width="1.4"/>
+<text x="536.4" y="582.0" font-size="12.5" font-weight="700" fill="#212529" text-anchor="start">AB2 · Academic Building 2</text>
+<text x="536.4" y="599.0" font-size="11" font-weight="normal" fill="#495057" text-anchor="start">10.13.0.0/16</text>
+<rect x="565.0" y="614.0" width="150.0" height="36.0" rx="7" fill="#e7f5ff" stroke="#1971c2" stroke-width="1.8"/>
+<text x="640.0" y="630.0" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">DIST-AB2</text>
+<text x="640.0" y="644.0" font-size="9.5" font-weight="normal" fill="#495057" text-anchor="middle">L3 gateways · OSPF</text>
+<line x1="640.0" y1="650.0" x2="582.2" y2="688.0" stroke="#099268" stroke-width="2.2" stroke-dasharray="6 4"/>
+<rect x="528.4" y="689.0" width="107.6" height="30.0" rx="7" fill="#e6fcf5" stroke="#099268" stroke-width="1.8"/>
+<text x="582.2" y="708.5" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">ACC-AB2-1</text>
+<line x1="640.0" y1="650.0" x2="697.8" y2="688.0" stroke="#099268" stroke-width="2.2" stroke-dasharray="6 4"/>
+<rect x="644.0" y="689.0" width="107.6" height="30.0" rx="7" fill="#e6fcf5" stroke="#099268" stroke-width="1.8"/>
+<text x="697.8" y="708.5" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">ACC-AB2-2</text>
+<text x="536.4" y="756.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">10  MGMT</text>
+<text x="743.6" y="756.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.13.10.0/24</text>
+<text x="536.4" y="771.5" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">15  AP-MGMT</text>
+<text x="743.6" y="771.5" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.13.15.0/24</text>
+<text x="536.4" y="787.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">30  FACULTY</text>
+<text x="743.6" y="787.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.13.30.0/24</text>
+<text x="536.4" y="802.5" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">40  LAB</text>
+<text x="743.6" y="802.5" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.13.40.0/22</text>
+<text x="536.4" y="818.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">60  VOICE</text>
+<text x="743.6" y="818.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.13.60.0/24</text>
+<text x="536.4" y="833.5" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">70  CCTV</text>
+<text x="743.6" y="833.5" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.13.70.0/24</text>
+<line x1="720.0" y1="402.0" x2="887.2" y2="560.0" stroke="#1971c2" stroke-width="2.2"/>
+<rect x="771.6" y="560.0" width="231.2" height="300.0" rx="12" fill="#ffffff" stroke="#ced4da" stroke-width="1.4"/>
+<text x="783.6" y="582.0" font-size="12.5" font-weight="700" fill="#212529" text-anchor="start">LIB · Library &amp; Innovation Lab</text>
+<text x="783.6" y="599.0" font-size="11" font-weight="normal" fill="#495057" text-anchor="start">10.14.0.0/16</text>
+<rect x="812.2" y="614.0" width="150.0" height="36.0" rx="7" fill="#e7f5ff" stroke="#1971c2" stroke-width="1.8"/>
+<text x="887.2" y="630.0" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">DIST-LIB</text>
+<text x="887.2" y="644.0" font-size="9.5" font-weight="normal" fill="#495057" text-anchor="middle">L3 gateways · OSPF</text>
+<line x1="887.2" y1="650.0" x2="829.4" y2="688.0" stroke="#099268" stroke-width="2.2" stroke-dasharray="6 4"/>
+<rect x="775.6" y="689.0" width="107.6" height="30.0" rx="7" fill="#e6fcf5" stroke="#099268" stroke-width="1.8"/>
+<text x="829.4" y="708.5" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">ACC-LIB-1</text>
+<line x1="887.2" y1="650.0" x2="945.0" y2="688.0" stroke="#099268" stroke-width="2.2" stroke-dasharray="6 4"/>
+<rect x="891.2" y="689.0" width="107.6" height="30.0" rx="7" fill="#e6fcf5" stroke="#099268" stroke-width="1.8"/>
+<text x="945.0" y="708.5" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">ACC-LIB-2</text>
+<text x="783.6" y="756.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">10  MGMT</text>
+<text x="990.8" y="756.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.14.10.0/24</text>
+<text x="783.6" y="771.5" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">15  AP-MGMT</text>
+<text x="990.8" y="771.5" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.14.15.0/24</text>
+<text x="783.6" y="787.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">20  ADMIN</text>
+<text x="990.8" y="787.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.14.20.0/24</text>
+<text x="783.6" y="802.5" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">50  STUDENT</text>
+<text x="990.8" y="802.5" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.14.50.0/24</text>
+<text x="783.6" y="818.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">60  VOICE</text>
+<text x="990.8" y="818.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.14.60.0/24</text>
+<text x="783.6" y="833.5" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">70  CCTV</text>
+<text x="990.8" y="833.5" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.14.70.0/24</text>
+<line x1="800.0" y1="402.0" x2="1134.4" y2="560.0" stroke="#1971c2" stroke-width="2.2"/>
+<rect x="1018.8" y="560.0" width="231.2" height="300.0" rx="12" fill="#ffffff" stroke="#ced4da" stroke-width="1.4"/>
+<text x="1030.8" y="582.0" font-size="12.5" font-weight="700" fill="#212529" text-anchor="start">HALL · Student Residence Halls</text>
+<text x="1030.8" y="599.0" font-size="11" font-weight="normal" fill="#495057" text-anchor="start">10.15.0.0/16</text>
+<rect x="1059.4" y="614.0" width="150.0" height="36.0" rx="7" fill="#e7f5ff" stroke="#1971c2" stroke-width="1.8"/>
+<text x="1134.4" y="630.0" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">DIST-HALL</text>
+<text x="1134.4" y="644.0" font-size="9.5" font-weight="normal" fill="#495057" text-anchor="middle">L3 gateways · OSPF</text>
+<line x1="1134.4" y1="650.0" x2="1076.6" y2="688.0" stroke="#099268" stroke-width="2.2" stroke-dasharray="6 4"/>
+<rect x="1022.8" y="689.0" width="107.6" height="30.0" rx="7" fill="#e6fcf5" stroke="#099268" stroke-width="1.8"/>
+<text x="1076.6" y="708.5" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">ACC-HALL-1</text>
+<line x1="1134.4" y1="650.0" x2="1192.2" y2="688.0" stroke="#099268" stroke-width="2.2" stroke-dasharray="6 4"/>
+<rect x="1138.4" y="689.0" width="107.6" height="30.0" rx="7" fill="#e6fcf5" stroke="#099268" stroke-width="1.8"/>
+<text x="1192.2" y="708.5" font-size="12.5" font-weight="600" fill="#212529" text-anchor="middle">ACC-HALL-2</text>
+<text x="1030.8" y="756.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">10  MGMT</text>
+<text x="1238.0" y="756.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.15.10.0/24</text>
+<text x="1030.8" y="771.5" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">15  AP-MGMT</text>
+<text x="1238.0" y="771.5" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.15.15.0/24</text>
+<text x="1030.8" y="787.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">20  ADMIN</text>
+<text x="1238.0" y="787.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.15.20.0/24</text>
+<text x="1030.8" y="802.5" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">50  STUDENT</text>
+<text x="1238.0" y="802.5" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.15.50.0/23</text>
+<text x="1030.8" y="818.0" font-size="10.5" font-weight="600" fill="#212529" text-anchor="start">70  CCTV</text>
+<text x="1238.0" y="818.0" font-size="10.5" font-weight="normal" fill="#495057" text-anchor="end">10.15.70.0/24</text>
+<rect x="403.7" y="457.5" width="472.6" height="18.5" rx="9.25" fill="#ffffff" stroke="#dee2e6" stroke-width="1"/>
+<text x="640.0" y="470.0" font-size="10.5" font-weight="normal" fill="#1971c2" text-anchor="middle">Each building: 2 routed /30 uplinks (one to each core) · OSPF equal-cost paths</text>
+<text x="30.0" y="886.0" font-size="10" font-weight="normal" fill="#868e96" text-anchor="start" font-style="italic">Device names, sizes and addresses are an academic design for coursework; they do not describe DIU's production network. Public ranges are RFC 5737 documentation addresses.</text>
+</svg>

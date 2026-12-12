@@ -1,0 +1,135 @@
+{
+  "campus": "Daffodil International University - Daffodil Smart City campus (academic prototype)",
+  "domain": "diu-campus.lab",
+  "services": {
+    "dhcp_dns": "10.1.80.10",
+    "ntp_syslog": "10.1.80.30",
+    "wlc": "10.1.10.20"
+  },
+  "lab_password_placeholder": "CHANGE-ME-lab-only",
+
+  "vlans": {
+    "10":  { "name": "MGMT",         "purpose": "Switch and router management (SSH)", "dhcp": false },
+    "15":  { "name": "AP-MGMT",      "purpose": "Lightweight access points (CAPWAP tunnel to the WLC)", "dhcp": true, "wlc_option": true },
+    "20":  { "name": "ADMIN",        "purpose": "Administrative, registrar, accounts and office staff PCs", "dhcp": true },
+    "30":  { "name": "FACULTY",      "purpose": "Faculty and department office PCs", "dhcp": true },
+    "40":  { "name": "LAB",          "purpose": "Computer lab PCs", "dhcp": true, "restricted": true },
+    "50":  { "name": "STUDENT",      "purpose": "Student wired ports (library desks, residence halls)", "dhcp": true, "restricted": true },
+    "60":  { "name": "VOICE",        "purpose": "IP phones", "dhcp": true },
+    "70":  { "name": "CCTV",         "purpose": "IP cameras and door controllers", "dhcp": true },
+    "80":  { "name": "SERVERS",      "purpose": "Internal servers (DHCP/DNS, directory, ERP, LMS, NMS)", "dhcp": false },
+    "90":  { "name": "DMZ",          "purpose": "Public-facing servers (university website)", "dhcp": false },
+    "99":  { "name": "NATIVE",       "purpose": "Unused native VLAN on every trunk (no IP, no hosts)", "dhcp": false },
+    "112": { "name": "WIFI-STAFF",   "purpose": "Staff and faculty Wi-Fi (SSID DIU-Staff)", "dhcp": true },
+    "128": { "name": "WIFI-STUDENT", "purpose": "Student Wi-Fi (SSID DIU-Student)", "dhcp": true, "restricted": true },
+    "192": { "name": "WIFI-GUEST",   "purpose": "Visitor Wi-Fi (SSID DIU-Guest), Internet only", "dhcp": true, "guest": true },
+    "999": { "name": "PARKING",      "purpose": "Unused access ports (shut down)", "dhcp": false }
+  },
+
+  "infrastructure": {
+    "block": "10.0.0.0/16",
+    "core1_to_distribution": "10.0.1.0/24",
+    "core2_to_distribution": "10.0.2.0/24",
+    "edge_and_core_links": "10.0.3.0/24",
+    "loopbacks": "10.0.255.0/24"
+  },
+
+  "data_center": {
+    "block": "10.1.0.0/16",
+    "subnets": {
+      "10":  "10.1.10.0/24",
+      "80":  "10.1.80.0/24",
+      "90":  "10.1.90.0/24",
+      "112": "10.1.112.0/21",
+      "128": "10.1.128.0/18",
+      "192": "10.1.192.0/22"
+    },
+    "hosts": [
+      { "name": "DC-SW1",          "ip": "10.1.10.11", "vlan": 10, "role": "Data-centre access switch (management)" },
+      { "name": "WLC-1",           "ip": "10.1.10.20", "vlan": 10, "role": "Wireless LAN controller", "port": "FastEthernet0/11" },
+      { "name": "SRV-DHCP-DNS",    "ip": "10.1.80.10", "vlan": 80, "role": "DHCP and DNS server", "port": "FastEthernet0/1" },
+      { "name": "SRV-DIRECTORY",   "ip": "10.1.80.11", "vlan": 80, "role": "Directory / authentication (AD, RADIUS)", "port": "FastEthernet0/2" },
+      { "name": "SRV-ERP",         "ip": "10.1.80.20", "vlan": 80, "role": "Student portal / ERP", "port": "FastEthernet0/3" },
+      { "name": "SRV-LMS",         "ip": "10.1.80.21", "vlan": 80, "role": "Learning management system", "port": "FastEthernet0/4" },
+      { "name": "SRV-NMS",         "ip": "10.1.80.30", "vlan": 80, "role": "Monitoring, Syslog and NTP", "port": "FastEthernet0/5" },
+      { "name": "SRV-NVR",         "ip": "10.1.80.40", "vlan": 80, "role": "CCTV video recorder", "port": "FastEthernet0/6" },
+      { "name": "DMZ-WEB",         "ip": "10.1.90.10", "vlan": 90, "role": "Public website", "port": "FastEthernet0/9" }
+    ]
+  },
+
+  "buildings": [
+    {
+      "id": 11, "code": "ADMIN", "name": "Administrative Building",
+      "access_switches": 2,
+      "vlans": { "10": 24, "15": 24, "20": 24, "30": 24, "60": 24, "70": 24 },
+      "ports": [
+        { "from": 1,  "to": 14, "vlan": 20, "voice": 60, "role": "Office PCs + IP phones" },
+        { "from": 15, "to": 18, "vlan": 30, "voice": 60, "role": "Faculty PCs + IP phones" },
+        { "from": 19, "to": 20, "vlan": 15, "role": "Access points", "kind": "ap" },
+        { "from": 21, "to": 22, "vlan": 70, "role": "CCTV cameras", "kind": "camera" }
+      ]
+    },
+    {
+      "id": 12, "code": "AB1", "name": "Academic Building 1",
+      "access_switches": 2,
+      "vlans": { "10": 24, "15": 24, "30": 24, "40": 22, "60": 24, "70": 24 },
+      "ports": [
+        { "from": 1,  "to": 6,  "vlan": 30, "voice": 60, "role": "Faculty PCs + IP phones" },
+        { "from": 7,  "to": 18, "vlan": 40, "role": "Computer lab PCs" },
+        { "from": 19, "to": 20, "vlan": 15, "role": "Access points", "kind": "ap" },
+        { "from": 21, "to": 22, "vlan": 70, "role": "CCTV cameras", "kind": "camera" }
+      ]
+    },
+    {
+      "id": 13, "code": "AB2", "name": "Academic Building 2",
+      "access_switches": 2,
+      "vlans": { "10": 24, "15": 24, "30": 24, "40": 22, "60": 24, "70": 24 },
+      "ports": [
+        { "from": 1,  "to": 6,  "vlan": 30, "voice": 60, "role": "Faculty PCs + IP phones" },
+        { "from": 7,  "to": 18, "vlan": 40, "role": "Computer lab PCs" },
+        { "from": 19, "to": 20, "vlan": 15, "role": "Access points", "kind": "ap" },
+        { "from": 21, "to": 22, "vlan": 70, "role": "CCTV cameras", "kind": "camera" }
+      ]
+    },
+    {
+      "id": 14, "code": "LIB", "name": "Library & Innovation Lab",
+      "access_switches": 2,
+      "vlans": { "10": 24, "15": 24, "20": 24, "50": 24, "60": 24, "70": 24 },
+      "ports": [
+        { "from": 1,  "to": 4,  "vlan": 20, "voice": 60, "role": "Library staff PCs + IP phones" },
+        { "from": 5,  "to": 16, "vlan": 50, "role": "Student desks and catalogue kiosks" },
+        { "from": 17, "to": 20, "vlan": 15, "role": "Access points", "kind": "ap" },
+        { "from": 21, "to": 22, "vlan": 70, "role": "CCTV cameras", "kind": "camera" }
+      ]
+    },
+    {
+      "id": 15, "code": "HALL", "name": "Student Residence Halls",
+      "access_switches": 2,
+      "vlans": { "10": 24, "15": 24, "20": 24, "50": 23, "70": 24 },
+      "ports": [
+        { "from": 1,  "to": 2,  "vlan": 20, "role": "Hall office PCs" },
+        { "from": 3,  "to": 16, "vlan": 50, "role": "Room ports for residents" },
+        { "from": 17, "to": 20, "vlan": 15, "role": "Access points", "kind": "ap" },
+        { "from": 21, "to": 22, "vlan": 70, "role": "CCTV cameras", "kind": "camera" }
+      ]
+    }
+  ],
+
+  "isps": [
+    {
+      "name": "ISP-A", "edge": "EDGE-R1", "role": "primary",
+      "link": "203.0.113.0/30", "public_block": "203.0.113.64/28", "ospf_default_metric": 10
+    },
+    {
+      "name": "ISP-B", "edge": "EDGE-R2", "role": "backup",
+      "link": "198.51.100.0/30", "public_block": "198.51.100.64/28", "ospf_default_metric": 100
+    }
+  ],
+  "published_server": { "inside": "10.1.90.10", "public_host_index": 6 },
+
+  "lab_internet": {
+    "isp_interconnect": "198.18.0.0/30",
+    "test_server_lan": "192.0.2.0/24",
+    "test_server": "192.0.2.10"
+  }
+}
