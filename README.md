@@ -9,6 +9,8 @@ A complete network design for a university campus, modelled on **Daffodil Intern
 >
 > *Academic prototype.* Building names, sizes and addresses are assumptions made for coursework. They do not describe DIU's real production network.
 
+**Full guide: [GUIDE.md](GUIDE.md)**. It explains how the project was built (tools, structure, main steps, design choices) and gives a step-by-step guide to using it offline, from reading the design to building the lab in Packet Tracer.
+
 ## What's inside
 
 | Deliverable | File |
